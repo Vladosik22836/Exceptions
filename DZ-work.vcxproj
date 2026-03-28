@@ -19,7 +19,17 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="FileHelper.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="Solver.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AppError.h" />
+    <ClInclude Include="FileError.h" />
+    <ClInclude Include="FileHelper.h" />
+    <ClInclude Include="MathError.h" />
+    <ClInclude Include="MemError.h" />
+    <ClInclude Include="Solver.h" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
